@@ -1,9 +1,9 @@
 ---
 alwaysApply: true
 ---
-# Keep the Braintrailz trail current
+# Keep the BrainTrailz trail current
 
-`trailz/references/braintrailz.md` is the trail map for this skill — why
+`trailmark/references/braintrailz.md` is the trail map for this skill: why
 decisions were made, not a changelog or session transcript.
 
 When building or changing this project:
@@ -13,8 +13,9 @@ When building or changing this project:
 - Capture the *why* and the test for the decision; skip back-and-forth and
   housekeeping detail
 - Match the existing voice: trail markers, reusable patterns, no fence
-- If `trailz/` source changed in a way that should ship, rebuild
-  `trailz.skill` (zip of `trailz/`)
+- No em dashes or double hyphens anywhere in the repo
+- If `trailmark/` source changed in a way that should ship, rebuild
+  `trailmark.skill` (zip of `trailmark/`)
 
 This project is held to its own standard. Any edit that makes a file longer
 without making it more useful is the wrong edit.
