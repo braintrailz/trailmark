@@ -14,13 +14,28 @@ doesn't belong to a tool at all.
 
 ## Why a dotfile, not a database
 
-`~/.trailz` is a plain text file in the home directory, not a database, not a
+`~/.trailz/` is plain text in the home directory, not a database, not a
 vector store, not a product feature. That's deliberate: any tool with a shell
 and a filesystem can append to it, regardless of vendor, regardless of
 whether it has a "memory" feature at all. The format is the interoperability
-layer. A dotfile also travels the way the rest of Marc's dotfiles do. It's
+layer. A dot folder also travels the way the rest of Marc's dotfiles do. It's
 already the right shape for a `~/dotfiles` repo or a sync tool, without any
 special-casing.
+
+## One folder, many trails
+
+`~/.trailz` started as one file. One file mixes everything, so a mark about a
+project and a mark about a hunch sit in the same scroll. It is now a folder:
+`trailmarks.md` is the default, a named workspace gets its own file, and an
+"as" or "to" clause picks the file outright (`as codemarc`, `to
+pos/waypoint`). Order of precedence is explicit name, then obvious context,
+then default, so saying nothing still works and saying something always wins.
+Names are confined to the folder: no absolute paths, no `..`. An old
+single-file `~/.trailz` moves to `trailmarks.md` on the first mark, so
+nothing on the trail is lost.
+
+The test: a mark needs zero extra words to land somewhere sensible, and one
+extra word to land somewhere specific.
 
 ## From trailz to Trailmark: one verb
 
@@ -31,7 +46,7 @@ renamed Trailmark, with "mark" as the verb: "mark this", "drop a mark",
 mid-thought or while driving, beats a product name you have to remember.
 
 The log stayed `~/.trailz`. Renaming the skill is not a reason to move the
-notebook; every tool already writing there keeps working.
+notebook. (The later move to a folder is covered above.)
 
 The test: if a trigger needs explaining, it is the wrong trigger.
 
